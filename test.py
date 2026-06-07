@@ -33,3 +33,6 @@ def test_change_strategy():
     
     order.change_strategy(ExpressDelivery())
     assert order.get_total() == 1000 + 600  # 1600
+
+def test_fail_demo():
+    assert 1 == 2  # этот тест упадёт
